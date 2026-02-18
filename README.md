@@ -4,6 +4,7 @@ A full-stack YouTube clone web application that allows users to watch videos, in
 
 ---
 
+
 ## 🚀 Project Overview
 
 **YouTubeProject** is a video streaming web application inspired by YouTube.
@@ -182,22 +183,22 @@ The project can be deployed on:
 ## 📸 Screenshots
 
 **Screenshot 1: Home Page**
-![image alt](https://github.com/snehalbolke13/YoutubeProject/blob/cf29193b9896a7be13d2ff82e1ba209abb5349a0/photo.png)
+![image alt](https://github.com/user-attachments/assets/3c94dcc9-d073-4784-bb91-7f28a8f566b4)
 
 **Screenshot 2: video Page**
-![image alt](https://github.com/snehalbolke13/YoutubeProject/blob/41b1c66918c0e8d2edcb3ec1fffc072c4b74d688/youtube_video.png)
+![image alt](https://github.com/user-attachments/assets/6af44797-abe1-47b5-9c1a-f382ee46aec3)
 
 **TASK 1:Comment Section Enhancements**
 
-https://github.com/user-attachments/assets/3209013b-2f9d-4f05-a539-a574b18a5cfa
+https://github.com/user-attachments/assets/504e7f6e-7ba9-43a2-a932-57f2d4f8afca
 
 **TASK 2 :Custom Video Player Gestures**
 
-https://github.com/user-attachments/assets/4157dc1b-e876-4613-8808-77a5bba402dc
+https://github.com/user-attachments/assets/6735bf12-58c1-4690-a578-8561f1e3ef6f
 
 **TASK 3:VoIP Video Calling Feature**
 
-https://github.com/user-attachments/assets/a9bfd471-922b-4180-864f-0b9794d15d9d
+https://github.com/user-attachments/assets/45507d95-4fad-4773-9fda-0f07a6adc989
 
 ## 📚 Learning Purpose
 
