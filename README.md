@@ -30,7 +30,7 @@ Since the backend server is not deployed, you must run it locally to load videos
 1️⃣ Open the live project link in your browser:
 
 ```
-https://youtube-project-fmbb.vercel.app/
+https://yourtube2-0-eight.vercel.app/watch/1
 ```
 
 2️⃣ Open the project in **VS Code**
@@ -121,7 +121,7 @@ YoutubeProject/
 ### 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/snehalbolke13/YoutubeProject.git
+[git clone https://github.com/rudrabhogle7738/yourtube2.0.git
 cd YoutubeProject
 ```
 
@@ -225,8 +225,8 @@ Contributions are welcome!
 
 ## 👩‍💻 Author
 
-**Snehal Bolke**
-GitHub: https://github.com/snehalbolke13
+**Rudra Bhogle**
+GitHub: https://github.com/rudrabhogle7738/yourtube2.0.git
 
 ---
 
